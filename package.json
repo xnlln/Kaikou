@@ -1,0 +1,17 @@
+{
+  "name": "kaikou",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Mandarin speaking trainer",
+  "scripts": {
+    "start": "node server.mjs", "model": "node tools/get-model.mjs",
+    "check": "node tools/check-course.mjs"
+  },
+  "dependencies": {
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1",
+    "pinyin-pro": "^3.29.5",
+    "sherpa-onnx-node": "^2.0.4"
+  }
+}
